@@ -14,7 +14,7 @@ class UsageSimulation:
 
         self.time_d = TimeDistribution(hour_peak=self.cfg.hour_peak, kappa=self.cfg.kappa)
         self.prompt_d = lognorm(s = self.cfg.prompt_sigma, scale = self.cfg.median_prompt_tokens)
-        self.completion_d = CompletionTokenDist() if self.cfg.median_decode_prompts is None else CompletionTokenDist(indep_sigma= self.cfg.decode_sigma, indep_scale = self.cfg.media_decode_prompts)
+        self.completion_d = CompletionTokenDist() if self.cfg.median_decode_prompts is None else CompletionTokenDist(indep_sigma= self.cfg.decode_sigma, indep_scale = self.cfg.median_decode_prompts)
 
     
     def simulate(self):
