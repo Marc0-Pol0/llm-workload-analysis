@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+__MACOSX/
+.vscode/
+.idea/
+
+# Data and generated outputs (datasets are not redistributed)
+/data/
+/figs/
+/index.html
+*.parquet
+*.npy
+*.dat
+*.joblib
+*.csv
